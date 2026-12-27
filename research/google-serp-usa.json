@@ -1,0 +1,974 @@
+﻿{
+    "market":  "USA",
+    "country_code":  "us",
+    "source":  "Google Autocomplete (suggestqueries.google.com)",
+    "generated_at":  "2026-12-26T18:17:46.1997119Z",
+    "total_candidates":  92,
+    "top_keywords":  [
+                         {
+                             "keyword":  "best iptv for firestick usa",
+                             "word_count":  5,
+                             "suggest_rank":  1,
+                             "appearances":  2,
+                             "intent":  "commercial",
+                             "score":  97,
+                             "seed":  "iptv firestick usa"
+                         },
+                         {
+                             "keyword":  "best iptv without buffering",
+                             "word_count":  4,
+                             "suggest_rank":  2,
+                             "appearances":  2,
+                             "intent":  "commercial",
+                             "score":  95,
+                             "seed":  "iptv without buffering"
+                         },
+                         {
+                             "keyword":  "best iptv player without buffering",
+                             "word_count":  5,
+                             "suggest_rank":  2,
+                             "appearances":  2,
+                             "intent":  "commercial",
+                             "score":  95,
+                             "seed":  "iptv without buffering"
+                         },
+                         {
+                             "keyword":  "best iptv service without buffering",
+                             "word_count":  5,
+                             "suggest_rank":  3,
+                             "appearances":  2,
+                             "intent":  "commercial",
+                             "score":  93,
+                             "seed":  "iptv without buffering"
+                         },
+                         {
+                             "keyword":  "best iptv usa 2026",
+                             "word_count":  4,
+                             "suggest_rank":  1,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  91,
+                             "seed":  "best iptv usa"
+                         },
+                         {
+                             "keyword":  "best 4k iptv streaming service",
+                             "word_count":  5,
+                             "suggest_rank":  2,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  89,
+                             "seed":  "4k iptv streaming"
+                         },
+                         {
+                             "keyword":  "best iptv for firestick 2025 usa",
+                             "word_count":  6,
+                             "suggest_rank":  2,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  89,
+                             "seed":  "best iptv firestick usa"
+                         },
+                         {
+                             "keyword":  "best iptv for nfl",
+                             "word_count":  4,
+                             "suggest_rank":  3,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  87,
+                             "seed":  "iptv for nfl"
+                         },
+                         {
+                             "keyword":  "best iptv for nba",
+                             "word_count":  4,
+                             "suggest_rank":  3,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  87,
+                             "seed":  "iptv for nba"
+                         },
+                         {
+                             "keyword":  "iptv no buffering service",
+                             "word_count":  4,
+                             "suggest_rank":  3,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  87,
+                             "seed":  "iptv without buffering"
+                         },
+                         {
+                             "keyword":  "best iptv usa provider",
+                             "word_count":  4,
+                             "suggest_rank":  3,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  87,
+                             "seed":  "best iptv usa"
+                         },
+                         {
+                             "keyword":  "best iptv usa channels",
+                             "word_count":  4,
+                             "suggest_rank":  4,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  85,
+                             "seed":  "best iptv usa"
+                         },
+                         {
+                             "keyword":  "best iptv provider no buffering",
+                             "word_count":  5,
+                             "suggest_rank":  4,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  85,
+                             "seed":  "best iptv without buffering"
+                         },
+                         {
+                             "keyword":  "iptv service without buffering",
+                             "word_count":  4,
+                             "suggest_rank":  5,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  83,
+                             "seed":  "iptv without buffering"
+                         },
+                         {
+                             "keyword":  "best iptv firestick 2023",
+                             "word_count":  4,
+                             "suggest_rank":  5,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  83,
+                             "seed":  "best iptv firestick usa"
+                         }
+                     ],
+    "all_candidates":  [
+                           {
+                               "keyword":  "best iptv for firestick usa",
+                               "word_count":  5,
+                               "suggest_rank":  1,
+                               "appearances":  2,
+                               "intent":  "commercial",
+                               "score":  97,
+                               "seed":  "iptv firestick usa"
+                           },
+                           {
+                               "keyword":  "best iptv without buffering",
+                               "word_count":  4,
+                               "suggest_rank":  2,
+                               "appearances":  2,
+                               "intent":  "commercial",
+                               "score":  95,
+                               "seed":  "iptv without buffering"
+                           },
+                           {
+                               "keyword":  "best iptv player without buffering",
+                               "word_count":  5,
+                               "suggest_rank":  2,
+                               "appearances":  2,
+                               "intent":  "commercial",
+                               "score":  95,
+                               "seed":  "iptv without buffering"
+                           },
+                           {
+                               "keyword":  "best iptv service without buffering",
+                               "word_count":  5,
+                               "suggest_rank":  3,
+                               "appearances":  2,
+                               "intent":  "commercial",
+                               "score":  93,
+                               "seed":  "iptv without buffering"
+                           },
+                           {
+                               "keyword":  "best iptv usa 2026",
+                               "word_count":  4,
+                               "suggest_rank":  1,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  91,
+                               "seed":  "best iptv usa"
+                           },
+                           {
+                               "keyword":  "best 4k iptv streaming service",
+                               "word_count":  5,
+                               "suggest_rank":  2,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  89,
+                               "seed":  "4k iptv streaming"
+                           },
+                           {
+                               "keyword":  "best iptv for firestick 2025 usa",
+                               "word_count":  6,
+                               "suggest_rank":  2,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  89,
+                               "seed":  "best iptv firestick usa"
+                           },
+                           {
+                               "keyword":  "iptv no buffering service",
+                               "word_count":  4,
+                               "suggest_rank":  3,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  87,
+                               "seed":  "iptv without buffering"
+                           },
+                           {
+                               "keyword":  "best iptv for nfl",
+                               "word_count":  4,
+                               "suggest_rank":  3,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  87,
+                               "seed":  "iptv for nfl"
+                           },
+                           {
+                               "keyword":  "best iptv usa provider",
+                               "word_count":  4,
+                               "suggest_rank":  3,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  87,
+                               "seed":  "best iptv usa"
+                           },
+                           {
+                               "keyword":  "best iptv for nba",
+                               "word_count":  4,
+                               "suggest_rank":  3,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  87,
+                               "seed":  "iptv for nba"
+                           },
+                           {
+                               "keyword":  "best iptv usa channels",
+                               "word_count":  4,
+                               "suggest_rank":  4,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  85,
+                               "seed":  "best iptv usa"
+                           },
+                           {
+                               "keyword":  "best iptv provider no buffering",
+                               "word_count":  5,
+                               "suggest_rank":  4,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  85,
+                               "seed":  "best iptv without buffering"
+                           },
+                           {
+                               "keyword":  "best iptv canada no buffering",
+                               "word_count":  5,
+                               "suggest_rank":  5,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  83,
+                               "seed":  "best iptv without buffering"
+                           },
+                           {
+                               "keyword":  "iptv service without buffering",
+                               "word_count":  4,
+                               "suggest_rank":  5,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  83,
+                               "seed":  "iptv without buffering"
+                           },
+                           {
+                               "keyword":  "best iptv for nfl games",
+                               "word_count":  5,
+                               "suggest_rank":  5,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  83,
+                               "seed":  "iptv for nfl"
+                           },
+                           {
+                               "keyword":  "best iptv firestick 2023",
+                               "word_count":  4,
+                               "suggest_rank":  5,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  83,
+                               "seed":  "best iptv firestick usa"
+                           },
+                           {
+                               "keyword":  "best iptv no buffering reddit",
+                               "word_count":  5,
+                               "suggest_rank":  1,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  81,
+                               "seed":  "best iptv without buffering"
+                           },
+                           {
+                               "keyword":  "best iptv firestick service",
+                               "word_count":  4,
+                               "suggest_rank":  6,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  81,
+                               "seed":  "best iptv firestick usa"
+                           },
+                           {
+                               "keyword":  "best iptv usa canada",
+                               "word_count":  4,
+                               "suggest_rank":  6,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  81,
+                               "seed":  "best iptv usa"
+                           },
+                           {
+                               "keyword":  "iptv without buffering",
+                               "word_count":  3,
+                               "suggest_rank":  1,
+                               "appearances":  1,
+                               "intent":  "informational/investigation",
+                               "score":  79,
+                               "seed":  "how to watch iptv without buffering"
+                           },
+                           {
+                               "keyword":  "iptv without buffering reddit",
+                               "word_count":  4,
+                               "suggest_rank":  1,
+                               "appearances":  1,
+                               "intent":  "informational/investigation",
+                               "score":  79,
+                               "seed":  "iptv without buffering"
+                           },
+                           {
+                               "keyword":  "iptv usa free trial",
+                               "word_count":  4,
+                               "suggest_rank":  2,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  79,
+                               "seed":  "iptv usa"
+                           },
+                           {
+                               "keyword":  "iptv player without buffering",
+                               "word_count":  4,
+                               "suggest_rank":  6,
+                               "appearances":  1,
+                               "intent":  "informational/investigation",
+                               "score":  79,
+                               "seed":  "iptv without buffering"
+                           },
+                           {
+                               "keyword":  "best iptv usa reddit",
+                               "word_count":  4,
+                               "suggest_rank":  2,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  79,
+                               "seed":  "best iptv usa"
+                           },
+                           {
+                               "keyword":  "best iptv usa service",
+                               "word_count":  4,
+                               "suggest_rank":  7,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  79,
+                               "seed":  "best iptv usa"
+                           },
+                           {
+                               "keyword":  "iptv service for nfl",
+                               "word_count":  4,
+                               "suggest_rank":  8,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  77,
+                               "seed":  "iptv for nfl"
+                           },
+                           {
+                               "keyword":  "iptv no buffering",
+                               "word_count":  3,
+                               "suggest_rank":  2,
+                               "appearances":  1,
+                               "intent":  "informational/investigation",
+                               "score":  77,
+                               "seed":  "iptv without buffering"
+                           },
+                           {
+                               "keyword":  "best usa iptv apk firestick",
+                               "word_count":  5,
+                               "suggest_rank":  3,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  77,
+                               "seed":  "best iptv firestick usa"
+                           },
+                           {
+                               "keyword":  "best iptv for nba reddit",
+                               "word_count":  5,
+                               "suggest_rank":  4,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  75,
+                               "seed":  "iptv for nba"
+                           },
+                           {
+                               "keyword":  "best iptv usa 2025",
+                               "word_count":  4,
+                               "suggest_rank":  9,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  75,
+                               "seed":  "best iptv usa"
+                           },
+                           {
+                               "keyword":  "best iptv for nfl reddit",
+                               "word_count":  5,
+                               "suggest_rank":  4,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  75,
+                               "seed":  "iptv for nfl"
+                           },
+                           {
+                               "keyword":  "best iptv usa 2026 reddit",
+                               "word_count":  5,
+                               "suggest_rank":  5,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  73,
+                               "seed":  "best iptv usa"
+                           },
+                           {
+                               "keyword":  "best iptv usa reviews",
+                               "word_count":  4,
+                               "suggest_rank":  10,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  73,
+                               "seed":  "best iptv usa"
+                           },
+                           {
+                               "keyword":  "how to watch iptv without buffering",
+                               "word_count":  6,
+                               "suggest_rank":  9,
+                               "appearances":  1,
+                               "intent":  "informational/investigation",
+                               "score":  73,
+                               "seed":  "iptv without buffering"
+                           },
+                           {
+                               "keyword":  "4k iptv streaming box",
+                               "word_count":  4,
+                               "suggest_rank":  1,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  73,
+                               "seed":  "4k iptv streaming"
+                           },
+                           {
+                               "keyword":  "iptv for nba games",
+                               "word_count":  4,
+                               "suggest_rank":  1,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  73,
+                               "seed":  "iptv for nba"
+                           },
+                           {
+                               "keyword":  "iptv for nfl games",
+                               "word_count":  4,
+                               "suggest_rank":  1,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  73,
+                               "seed":  "iptv for nfl"
+                           },
+                           {
+                               "keyword":  "iptv using fire stick",
+                               "word_count":  4,
+                               "suggest_rank":  2,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  71,
+                               "seed":  "iptv firestick usa"
+                           },
+                           {
+                               "keyword":  "best iptv for nfl sunday ticket",
+                               "word_count":  6,
+                               "suggest_rank":  11,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  71,
+                               "seed":  "iptv for nfl"
+                           },
+                           {
+                               "keyword":  "best iptv usa uk canada",
+                               "word_count":  5,
+                               "suggest_rank":  11,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  71,
+                               "seed":  "best iptv usa"
+                           },
+                           {
+                               "keyword":  "what is the best iptv player for firestick",
+                               "word_count":  8,
+                               "suggest_rank":  4,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  70,
+                               "seed":  "best iptv firestick usa"
+                           },
+                           {
+                               "keyword":  "shop deals on 4k iptv streaming box",
+                               "word_count":  7,
+                               "suggest_rank":  3,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  69,
+                               "seed":  "4k iptv streaming"
+                           },
+                           {
+                               "keyword":  "best usa iptv service providers",
+                               "word_count":  5,
+                               "suggest_rank":  14,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  69,
+                               "seed":  "best iptv usa"
+                           },
+                           {
+                               "keyword":  "best iptv usa services in 2026",
+                               "word_count":  6,
+                               "suggest_rank":  12,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  69,
+                               "seed":  "best iptv usa"
+                           },
+                           {
+                               "keyword":  "best iptv for nfl games reddit",
+                               "word_count":  6,
+                               "suggest_rank":  7,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  69,
+                               "seed":  "iptv for nfl"
+                           },
+                           {
+                               "keyword":  "how to watch iptv with subtitles",
+                               "word_count":  6,
+                               "suggest_rank":  4,
+                               "appearances":  1,
+                               "intent":  "informational/investigation",
+                               "score":  68,
+                               "seed":  "how to watch iptv without buffering"
+                           },
+                           {
+                               "keyword":  "best iptv usa free trial",
+                               "word_count":  5,
+                               "suggest_rank":  8,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  67,
+                               "seed":  "best iptv usa"
+                           },
+                           {
+                               "keyword":  "iptv usa channels m3u",
+                               "word_count":  4,
+                               "suggest_rank":  4,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  67,
+                               "seed":  "iptv usa"
+                           },
+                           {
+                               "keyword":  "can you stream 4k",
+                               "word_count":  4,
+                               "suggest_rank":  4,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  67,
+                               "seed":  "4k iptv streaming"
+                           },
+                           {
+                               "keyword":  "are any streaming services 4k",
+                               "word_count":  5,
+                               "suggest_rank":  5,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  65,
+                               "seed":  "4k iptv streaming"
+                           },
+                           {
+                               "keyword":  "iptv channel for nba",
+                               "word_count":  4,
+                               "suggest_rank":  5,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  65,
+                               "seed":  "iptv for nba"
+                           },
+                           {
+                               "keyword":  "iptv usa service",
+                               "word_count":  3,
+                               "suggest_rank":  10,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  63,
+                               "seed":  "iptv usa"
+                           },
+                           {
+                               "keyword":  "why does my streaming keep buffering",
+                               "word_count":  6,
+                               "suggest_rank":  6,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  63,
+                               "seed":  "best iptv without buffering"
+                           },
+                           {
+                               "keyword":  "iptv usa channels",
+                               "word_count":  3,
+                               "suggest_rank":  1,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  63,
+                               "seed":  "iptv usa"
+                           },
+                           {
+                               "keyword":  "iptv url for nba",
+                               "word_count":  4,
+                               "suggest_rank":  6,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  63,
+                               "seed":  "iptv for nba"
+                           },
+                           {
+                               "keyword":  "iptv for nba reddit",
+                               "word_count":  4,
+                               "suggest_rank":  2,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  61,
+                               "seed":  "iptv for nba"
+                           },
+                           {
+                               "keyword":  "iptv for nfl reddit",
+                               "word_count":  4,
+                               "suggest_rank":  2,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  61,
+                               "seed":  "iptv for nfl"
+                           },
+                           {
+                               "keyword":  "how to watch iptv for free",
+                               "word_count":  6,
+                               "suggest_rank":  3,
+                               "appearances":  1,
+                               "intent":  "informational/investigation",
+                               "score":  60,
+                               "seed":  "how to watch iptv without buffering"
+                           },
+                           {
+                               "keyword":  "iptv firestick 4k",
+                               "word_count":  3,
+                               "suggest_rank":  3,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  59,
+                               "seed":  "iptv firestick usa"
+                           },
+                           {
+                               "keyword":  "best usa iptv provider reddit",
+                               "word_count":  5,
+                               "suggest_rank":  15,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  59,
+                               "seed":  "best iptv usa"
+                           },
+                           {
+                               "keyword":  "best usa iptv apk",
+                               "word_count":  4,
+                               "suggest_rank":  13,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  59,
+                               "seed":  "best iptv usa"
+                           },
+                           {
+                               "keyword":  "iptv usa providers",
+                               "word_count":  3,
+                               "suggest_rank":  5,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  55,
+                               "seed":  "iptv usa"
+                           },
+                           {
+                               "keyword":  "iptv channel for nfl",
+                               "word_count":  4,
+                               "suggest_rank":  10,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  55,
+                               "seed":  "iptv for nfl"
+                           },
+                           {
+                               "keyword":  "iptv playlist for nfl games",
+                               "word_count":  5,
+                               "suggest_rank":  6,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  53,
+                               "seed":  "iptv for nfl"
+                           },
+                           {
+                               "keyword":  "iptv usa channels list",
+                               "word_count":  4,
+                               "suggest_rank":  14,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  51,
+                               "seed":  "iptv usa"
+                           },
+                           {
+                               "keyword":  "iptv nfl sunday ticket",
+                               "word_count":  4,
+                               "suggest_rank":  14,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  51,
+                               "seed":  "iptv for nfl"
+                           },
+                           {
+                               "keyword":  "iptv usa channels only",
+                               "word_count":  4,
+                               "suggest_rank":  13,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  51,
+                               "seed":  "iptv usa"
+                           },
+                           {
+                               "keyword":  "iptv url for nfl",
+                               "word_count":  4,
+                               "suggest_rank":  12,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  51,
+                               "seed":  "iptv for nfl"
+                           },
+                           {
+                               "keyword":  "iptv playlist for nba",
+                               "word_count":  4,
+                               "suggest_rank":  7,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  51,
+                               "seed":  "iptv for nba"
+                           },
+                           {
+                               "keyword":  "iptv usa reddit",
+                               "word_count":  3,
+                               "suggest_rank":  3,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  49,
+                               "seed":  "iptv usa"
+                           },
+                           {
+                               "keyword":  "iptv usa channels free",
+                               "word_count":  4,
+                               "suggest_rank":  8,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  49,
+                               "seed":  "iptv usa"
+                           },
+                           {
+                               "keyword":  "free iptv for nba",
+                               "word_count":  4,
+                               "suggest_rank":  8,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  49,
+                               "seed":  "iptv for nba"
+                           },
+                           {
+                               "keyword":  "4k iptv usa",
+                               "word_count":  3,
+                               "suggest_rank":  8,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  49,
+                               "seed":  "4k iptv streaming"
+                           },
+                           {
+                               "keyword":  "iptv nba github m3u",
+                               "word_count":  4,
+                               "suggest_rank":  9,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  47,
+                               "seed":  "iptv for nba"
+                           },
+                           {
+                               "keyword":  "iptv usa network",
+                               "word_count":  3,
+                               "suggest_rank":  9,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  47,
+                               "seed":  "iptv usa"
+                           },
+                           {
+                               "keyword":  "iptv playlist for nfl",
+                               "word_count":  4,
+                               "suggest_rank":  9,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  47,
+                               "seed":  "iptv for nfl"
+                           },
+                           {
+                               "keyword":  "iptv usa playlist",
+                               "word_count":  3,
+                               "suggest_rank":  6,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  43,
+                               "seed":  "iptv usa"
+                           },
+                           {
+                               "keyword":  "iptv usa m3u",
+                               "word_count":  3,
+                               "suggest_rank":  11,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  43,
+                               "seed":  "iptv usa"
+                           },
+                           {
+                               "keyword":  "iptv nba live",
+                               "word_count":  3,
+                               "suggest_rank":  11,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  43,
+                               "seed":  "iptv for nba"
+                           },
+                           {
+                               "keyword":  "4k iptv free",
+                               "word_count":  3,
+                               "suggest_rank":  6,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  43,
+                               "seed":  "4k iptv streaming"
+                           },
+                           {
+                               "keyword":  "iptv nba stream",
+                               "word_count":  3,
+                               "suggest_rank":  13,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  41,
+                               "seed":  "iptv for nba"
+                           },
+                           {
+                               "keyword":  "iptv usa legal",
+                               "word_count":  3,
+                               "suggest_rank":  12,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  41,
+                               "seed":  "iptv usa"
+                           },
+                           {
+                               "keyword":  "iptv nba playoffs",
+                               "word_count":  3,
+                               "suggest_rank":  15,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  41,
+                               "seed":  "iptv for nba"
+                           },
+                           {
+                               "keyword":  "iptv usa github",
+                               "word_count":  3,
+                               "suggest_rank":  7,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  41,
+                               "seed":  "iptv usa"
+                           },
+                           {
+                               "keyword":  "iptv nfl redzone",
+                               "word_count":  3,
+                               "suggest_rank":  13,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  41,
+                               "seed":  "iptv for nfl"
+                           },
+                           {
+                               "keyword":  "4k iptv reddit",
+                               "word_count":  3,
+                               "suggest_rank":  7,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  41,
+                               "seed":  "4k iptv streaming"
+                           },
+                           {
+                               "keyword":  "iptv nba finals",
+                               "word_count":  3,
+                               "suggest_rank":  12,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  41,
+                               "seed":  "iptv for nba"
+                           },
+                           {
+                               "keyword":  "iptv nba m3u",
+                               "word_count":  3,
+                               "suggest_rank":  14,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  41,
+                               "seed":  "iptv for nba"
+                           },
+                           {
+                               "keyword":  "iptv nfl redzone reddit",
+                               "word_count":  4,
+                               "suggest_rank":  15,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  41,
+                               "seed":  "iptv for nfl"
+                           },
+                           {
+                               "keyword":  "iptv usa only",
+                               "word_count":  3,
+                               "suggest_rank":  15,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  41,
+                               "seed":  "iptv usa"
+                           },
+                           {
+                               "keyword":  "iptv nba github",
+                               "word_count":  3,
+                               "suggest_rank":  10,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  35,
+                               "seed":  "iptv for nba"
+                           }
+                       ]
+}

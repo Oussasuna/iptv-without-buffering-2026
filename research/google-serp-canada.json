@@ -1,0 +1,731 @@
+﻿{
+    "market":  "Canada",
+    "country_code":  "ca",
+    "source":  "Google Autocomplete (suggestqueries.google.com)",
+    "generated_at":  "2026-12-26T18:27:40.8684742Z",
+    "total_candidates":  65,
+    "top_keywords":  [
+                         {
+                             "keyword":  "best iptv for nhl games",
+                             "word_count":  5,
+                             "suggest_rank":  1,
+                             "appearances":  2,
+                             "intent":  "commercial",
+                             "score":  97,
+                             "seed":  "iptv for nhl"
+                         },
+                         {
+                             "keyword":  "best iptv for nhl in canada",
+                             "word_count":  6,
+                             "suggest_rank":  2,
+                             "appearances":  2,
+                             "intent":  "commercial",
+                             "score":  95,
+                             "seed":  "iptv for nhl"
+                         },
+                         {
+                             "keyword":  "best iptv canada 2026",
+                             "word_count":  4,
+                             "suggest_rank":  1,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  91,
+                             "seed":  "best iptv canada"
+                         },
+                         {
+                             "keyword":  "best iptv app for firestick canada",
+                             "word_count":  6,
+                             "suggest_rank":  2,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  89,
+                             "seed":  "best iptv firestick canada"
+                         },
+                         {
+                             "keyword":  "best 4k iptv canada",
+                             "word_count":  4,
+                             "suggest_rank":  2,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  89,
+                             "seed":  "4k iptv canada"
+                         },
+                         {
+                             "keyword":  "best iptv for hockey",
+                             "word_count":  4,
+                             "suggest_rank":  3,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  87,
+                             "seed":  "best iptv for nhl"
+                         },
+                         {
+                             "keyword":  "best iptv service canada firestick",
+                             "word_count":  5,
+                             "suggest_rank":  3,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  87,
+                             "seed":  "best iptv firestick canada"
+                         },
+                         {
+                             "keyword":  "best 4k iptv service canada",
+                             "word_count":  5,
+                             "suggest_rank":  3,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  87,
+                             "seed":  "4k iptv canada"
+                         },
+                         {
+                             "keyword":  "best iptv for nhl",
+                             "word_count":  4,
+                             "suggest_rank":  3,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  87,
+                             "seed":  "iptv for nhl"
+                         },
+                         {
+                             "keyword":  "best iptv canada for hockey",
+                             "word_count":  5,
+                             "suggest_rank":  4,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  85,
+                             "seed":  "best iptv canada"
+                         },
+                         {
+                             "keyword":  "buy iptv subscription canada",
+                             "word_count":  4,
+                             "suggest_rank":  4,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  85,
+                             "seed":  "iptv subscription canada"
+                         },
+                         {
+                             "keyword":  "best iptv for hockey in canada",
+                             "word_count":  6,
+                             "suggest_rank":  5,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  83,
+                             "seed":  "best iptv for nhl"
+                         },
+                         {
+                             "keyword":  "best iptv canada for indian channels",
+                             "word_count":  6,
+                             "suggest_rank":  5,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  83,
+                             "seed":  "best iptv canada"
+                         },
+                         {
+                             "keyword":  "iptv box subscription canada",
+                             "word_count":  4,
+                             "suggest_rank":  5,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  83,
+                             "seed":  "iptv subscription canada"
+                         },
+                         {
+                             "keyword":  "indian iptv subscription canada",
+                             "word_count":  4,
+                             "suggest_rank":  6,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  81,
+                             "seed":  "iptv subscription canada"
+                         }
+                     ],
+    "all_candidates":  [
+                           {
+                               "keyword":  "best iptv for nhl games",
+                               "word_count":  5,
+                               "suggest_rank":  1,
+                               "appearances":  2,
+                               "intent":  "commercial",
+                               "score":  97,
+                               "seed":  "iptv for nhl"
+                           },
+                           {
+                               "keyword":  "best iptv for nhl in canada",
+                               "word_count":  6,
+                               "suggest_rank":  2,
+                               "appearances":  2,
+                               "intent":  "commercial",
+                               "score":  95,
+                               "seed":  "iptv for nhl"
+                           },
+                           {
+                               "keyword":  "best iptv canada 2026",
+                               "word_count":  4,
+                               "suggest_rank":  1,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  91,
+                               "seed":  "best iptv canada"
+                           },
+                           {
+                               "keyword":  "best iptv app for firestick canada",
+                               "word_count":  6,
+                               "suggest_rank":  2,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  89,
+                               "seed":  "best iptv firestick canada"
+                           },
+                           {
+                               "keyword":  "best 4k iptv canada",
+                               "word_count":  4,
+                               "suggest_rank":  2,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  89,
+                               "seed":  "4k iptv canada"
+                           },
+                           {
+                               "keyword":  "best 4k iptv service canada",
+                               "word_count":  5,
+                               "suggest_rank":  3,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  87,
+                               "seed":  "4k iptv canada"
+                           },
+                           {
+                               "keyword":  "best iptv service canada firestick",
+                               "word_count":  5,
+                               "suggest_rank":  3,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  87,
+                               "seed":  "best iptv firestick canada"
+                           },
+                           {
+                               "keyword":  "best iptv for hockey",
+                               "word_count":  4,
+                               "suggest_rank":  3,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  87,
+                               "seed":  "best iptv for nhl"
+                           },
+                           {
+                               "keyword":  "best iptv for nhl",
+                               "word_count":  4,
+                               "suggest_rank":  3,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  87,
+                               "seed":  "iptv for nhl"
+                           },
+                           {
+                               "keyword":  "best iptv canada for hockey",
+                               "word_count":  5,
+                               "suggest_rank":  4,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  85,
+                               "seed":  "best iptv canada"
+                           },
+                           {
+                               "keyword":  "buy iptv subscription canada",
+                               "word_count":  4,
+                               "suggest_rank":  4,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  85,
+                               "seed":  "iptv subscription canada"
+                           },
+                           {
+                               "keyword":  "best iptv canada for indian channels",
+                               "word_count":  6,
+                               "suggest_rank":  5,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  83,
+                               "seed":  "best iptv canada"
+                           },
+                           {
+                               "keyword":  "iptv box subscription canada",
+                               "word_count":  4,
+                               "suggest_rank":  5,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  83,
+                               "seed":  "iptv subscription canada"
+                           },
+                           {
+                               "keyword":  "best iptv for hockey in canada",
+                               "word_count":  6,
+                               "suggest_rank":  5,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  83,
+                               "seed":  "best iptv for nhl"
+                           },
+                           {
+                               "keyword":  "indian iptv subscription canada",
+                               "word_count":  4,
+                               "suggest_rank":  6,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  81,
+                               "seed":  "iptv subscription canada"
+                           },
+                           {
+                               "keyword":  "best iptv canada apple tv",
+                               "word_count":  5,
+                               "suggest_rank":  6,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  81,
+                               "seed":  "best iptv canada"
+                           },
+                           {
+                               "keyword":  "is iptv illegal in canada",
+                               "word_count":  5,
+                               "suggest_rank":  4,
+                               "appearances":  3,
+                               "intent":  "informational",
+                               "score":  79,
+                               "seed":  "best iptv for nhl"
+                           },
+                           {
+                               "keyword":  "best iptv canada no buffering",
+                               "word_count":  5,
+                               "suggest_rank":  7,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  79,
+                               "seed":  "best iptv canada"
+                           },
+                           {
+                               "keyword":  "iptv subscription plans canada",
+                               "word_count":  4,
+                               "suggest_rank":  8,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  77,
+                               "seed":  "iptv subscription canada"
+                           },
+                           {
+                               "keyword":  "infomir iptv subscription price canada",
+                               "word_count":  5,
+                               "suggest_rank":  9,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  75,
+                               "seed":  "iptv subscription canada"
+                           },
+                           {
+                               "keyword":  "best iptv subscription 2026 canada",
+                               "word_count":  5,
+                               "suggest_rank":  10,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  73,
+                               "seed":  "iptv subscription canada"
+                           },
+                           {
+                               "keyword":  "best iptv for nhl hockey",
+                               "word_count":  5,
+                               "suggest_rank":  10,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  73,
+                               "seed":  "best iptv for nhl"
+                           },
+                           {
+                               "keyword":  "best iptv for firestick canada reddit",
+                               "word_count":  6,
+                               "suggest_rank":  1,
+                               "appearances":  2,
+                               "intent":  "commercial",
+                               "score":  72,
+                               "seed":  "iptv firestick canada"
+                           },
+                           {
+                               "keyword":  "iptv for nhl hockey",
+                               "word_count":  4,
+                               "suggest_rank":  2,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  71,
+                               "seed":  "iptv for nhl"
+                           },
+                           {
+                               "keyword":  "iptv canada channel list",
+                               "word_count":  4,
+                               "suggest_rank":  2,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  71,
+                               "seed":  "iptv canada"
+                           },
+                           {
+                               "keyword":  "iptv canada subscription",
+                               "word_count":  3,
+                               "suggest_rank":  7,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  69,
+                               "seed":  "iptv canada"
+                           },
+                           {
+                               "keyword":  "what is the best iptv player for firestick",
+                               "word_count":  8,
+                               "suggest_rank":  5,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  68,
+                               "seed":  "best iptv firestick canada"
+                           },
+                           {
+                               "keyword":  "iptv subscription canada reddit",
+                               "word_count":  4,
+                               "suggest_rank":  1,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  66,
+                               "seed":  "iptv subscription canada"
+                           },
+                           {
+                               "keyword":  "what is the best iptv player",
+                               "word_count":  6,
+                               "suggest_rank":  6,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  66,
+                               "seed":  "best iptv for nhl"
+                           },
+                           {
+                               "keyword":  "is iptv streaming illegal in canada",
+                               "word_count":  6,
+                               "suggest_rank":  5,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  65,
+                               "seed":  "4k iptv canada"
+                           },
+                           {
+                               "keyword":  "best iptv canada reddit firestick",
+                               "word_count":  5,
+                               "suggest_rank":  2,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  64,
+                               "seed":  "best iptv canada"
+                           },
+                           {
+                               "keyword":  "iptv subscription canada free trial",
+                               "word_count":  5,
+                               "suggest_rank":  2,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  64,
+                               "seed":  "iptv subscription canada"
+                           },
+                           {
+                               "keyword":  "iptv canada trial",
+                               "word_count":  3,
+                               "suggest_rank":  10,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  63,
+                               "seed":  "iptv canada"
+                           },
+                           {
+                               "keyword":  "iptv firestick near me",
+                               "word_count":  4,
+                               "suggest_rank":  6,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  63,
+                               "seed":  "iptv firestick canada"
+                           },
+                           {
+                               "keyword":  "best iptv canada free trial",
+                               "word_count":  5,
+                               "suggest_rank":  3,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  62,
+                               "seed":  "best iptv canada"
+                           },
+                           {
+                               "keyword":  "best iptv subscription canada reddit",
+                               "word_count":  5,
+                               "suggest_rank":  3,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  62,
+                               "seed":  "iptv subscription canada"
+                           },
+                           {
+                               "keyword":  "top rated iptv player",
+                               "word_count":  4,
+                               "suggest_rank":  8,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  62,
+                               "seed":  "best iptv for nhl"
+                           },
+                           {
+                               "keyword":  "is nhl tv worth it",
+                               "word_count":  5,
+                               "suggest_rank":  7,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  61,
+                               "seed":  "best iptv for nhl"
+                           },
+                           {
+                               "keyword":  "best iptv for firestick 2025 canada",
+                               "word_count":  6,
+                               "suggest_rank":  4,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  60,
+                               "seed":  "best iptv firestick canada"
+                           },
+                           {
+                               "keyword":  "best iptv for hockey reddit",
+                               "word_count":  5,
+                               "suggest_rank":  4,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  60,
+                               "seed":  "best iptv for nhl"
+                           },
+                           {
+                               "keyword":  "iptv canada price",
+                               "word_count":  3,
+                               "suggest_rank":  3,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  59,
+                               "seed":  "iptv canada"
+                           },
+                           {
+                               "keyword":  "iptv canada free trial",
+                               "word_count":  4,
+                               "suggest_rank":  5,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  58,
+                               "seed":  "iptv canada"
+                           },
+                           {
+                               "keyword":  "iptv canada 2026",
+                               "word_count":  3,
+                               "suggest_rank":  4,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  57,
+                               "seed":  "iptv canada"
+                           },
+                           {
+                               "keyword":  "iptv firestick kijiji",
+                               "word_count":  3,
+                               "suggest_rank":  4,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  57,
+                               "seed":  "iptv firestick canada"
+                           },
+                           {
+                               "keyword":  "iptv firestick amazon",
+                               "word_count":  3,
+                               "suggest_rank":  5,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  55,
+                               "seed":  "iptv firestick canada"
+                           },
+                           {
+                               "keyword":  "best iptv for firestick 2023 canada reddit",
+                               "word_count":  7,
+                               "suggest_rank":  7,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  54,
+                               "seed":  "best iptv firestick canada"
+                           },
+                           {
+                               "keyword":  "free iptv subscription canada reddit",
+                               "word_count":  5,
+                               "suggest_rank":  7,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  54,
+                               "seed":  "iptv subscription canada"
+                           },
+                           {
+                               "keyword":  "4k dream iptv",
+                               "word_count":  3,
+                               "suggest_rank":  6,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  53,
+                               "seed":  "4k iptv canada"
+                           },
+                           {
+                               "keyword":  "iptv nhl network",
+                               "word_count":  3,
+                               "suggest_rank":  6,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  53,
+                               "seed":  "iptv for nhl"
+                           },
+                           {
+                               "keyword":  "iptv canada indian channels",
+                               "word_count":  4,
+                               "suggest_rank":  11,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  53,
+                               "seed":  "iptv canada"
+                           },
+                           {
+                               "keyword":  "iptv nhl canada",
+                               "word_count":  3,
+                               "suggest_rank":  7,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  51,
+                               "seed":  "iptv for nhl"
+                           },
+                           {
+                               "keyword":  "iptv canada plus reviews",
+                               "word_count":  4,
+                               "suggest_rank":  15,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  51,
+                               "seed":  "iptv canada"
+                           },
+                           {
+                               "keyword":  "4k iptv box",
+                               "word_count":  3,
+                               "suggest_rank":  7,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  51,
+                               "seed":  "4k iptv canada"
+                           },
+                           {
+                               "keyword":  "iptv canada app",
+                               "word_count":  3,
+                               "suggest_rank":  8,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  49,
+                               "seed":  "iptv canada"
+                           },
+                           {
+                               "keyword":  "iptv firestick canada reddit",
+                               "word_count":  4,
+                               "suggest_rank":  1,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  48,
+                               "seed":  "iptv firestick canada"
+                           },
+                           {
+                               "keyword":  "4k iptv canada reddit",
+                               "word_count":  4,
+                               "suggest_rank":  1,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  48,
+                               "seed":  "4k iptv canada"
+                           },
+                           {
+                               "keyword":  "iptv for nhl reddit",
+                               "word_count":  4,
+                               "suggest_rank":  1,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  48,
+                               "seed":  "iptv for nhl"
+                           },
+                           {
+                               "keyword":  "iptv canada providers",
+                               "word_count":  3,
+                               "suggest_rank":  9,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  47,
+                               "seed":  "iptv canada"
+                           },
+                           {
+                               "keyword":  "iptv firestick 2023 canada",
+                               "word_count":  4,
+                               "suggest_rank":  3,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  44,
+                               "seed":  "iptv firestick canada"
+                           },
+                           {
+                               "keyword":  "iptv canada firestick",
+                               "word_count":  3,
+                               "suggest_rank":  13,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  41,
+                               "seed":  "iptv canada"
+                           },
+                           {
+                               "keyword":  "iptv canada reddit",
+                               "word_count":  3,
+                               "suggest_rank":  1,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  38,
+                               "seed":  "iptv canada"
+                           },
+                           {
+                               "keyword":  "iptv canada reviews reddit",
+                               "word_count":  4,
+                               "suggest_rank":  6,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  38,
+                               "seed":  "iptv canada"
+                           },
+                           {
+                               "keyword":  "iptv canada reddit 2026",
+                               "word_count":  4,
+                               "suggest_rank":  14,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  26,
+                               "seed":  "iptv canada"
+                           },
+                           {
+                               "keyword":  "iptv nhl github",
+                               "word_count":  3,
+                               "suggest_rank":  8,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  24,
+                               "seed":  "iptv for nhl"
+                           },
+                           {
+                               "keyword":  "iptv canada free",
+                               "word_count":  3,
+                               "suggest_rank":  12,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  16,
+                               "seed":  "iptv canada"
+                           }
+                       ]
+}

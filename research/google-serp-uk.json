@@ -1,0 +1,758 @@
+﻿{
+    "market":  "UK",
+    "country_code":  "gb",
+    "source":  "Google Autocomplete (suggestqueries.google.com)",
+    "generated_at":  "2026-12-26T18:27:46.5604609Z",
+    "total_candidates":  68,
+    "top_keywords":  [
+                         {
+                             "keyword":  "best iptv provider firestick uk",
+                             "word_count":  5,
+                             "suggest_rank":  1,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  91,
+                             "seed":  "best iptv firestick uk"
+                         },
+                         {
+                             "keyword":  "best iptv uk trustpilot",
+                             "word_count":  4,
+                             "suggest_rank":  1,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  91,
+                             "seed":  "best iptv uk"
+                         },
+                         {
+                             "keyword":  "best iptv for football uk",
+                             "word_count":  5,
+                             "suggest_rank":  1,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  91,
+                             "seed":  "iptv for football uk"
+                         },
+                         {
+                             "keyword":  "best iptv player for firestick uk",
+                             "word_count":  6,
+                             "suggest_rank":  2,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  89,
+                             "seed":  "best iptv firestick uk"
+                         },
+                         {
+                             "keyword":  "best iptv uk 2026",
+                             "word_count":  4,
+                             "suggest_rank":  2,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  89,
+                             "seed":  "best iptv uk"
+                         },
+                         {
+                             "keyword":  "best iptv uk trustpilot for firestick",
+                             "word_count":  6,
+                             "suggest_rank":  5,
+                             "appearances":  2,
+                             "intent":  "commercial",
+                             "score":  89,
+                             "seed":  "best iptv uk"
+                         },
+                         {
+                             "keyword":  "best vpn for iptv firestick uk",
+                             "word_count":  6,
+                             "suggest_rank":  3,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  87,
+                             "seed":  "best iptv firestick uk"
+                         },
+                         {
+                             "keyword":  "best iptv uk provider",
+                             "word_count":  4,
+                             "suggest_rank":  3,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  87,
+                             "seed":  "best iptv uk"
+                         },
+                         {
+                             "keyword":  "best iptv sports uk",
+                             "word_count":  4,
+                             "suggest_rank":  4,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  85,
+                             "seed":  "iptv sports uk"
+                         },
+                         {
+                             "keyword":  "best iptv uk with vpn",
+                             "word_count":  5,
+                             "suggest_rank":  4,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  85,
+                             "seed":  "best iptv uk"
+                         },
+                         {
+                             "keyword":  "iptv uk subscription",
+                             "word_count":  3,
+                             "suggest_rank":  1,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  81,
+                             "seed":  "iptv uk"
+                         },
+                         {
+                             "keyword":  "best firestick alternative for iptv uk",
+                             "word_count":  6,
+                             "suggest_rank":  6,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  81,
+                             "seed":  "best iptv firestick uk"
+                         },
+                         {
+                             "keyword":  "iptv uk subscription trial",
+                             "word_count":  4,
+                             "suggest_rank":  6,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  81,
+                             "seed":  "iptv uk"
+                         },
+                         {
+                             "keyword":  "best iptv uk provider 2026",
+                             "word_count":  5,
+                             "suggest_rank":  7,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  79,
+                             "seed":  "best iptv uk"
+                         },
+                         {
+                             "keyword":  "iptv subscription uk sports",
+                             "word_count":  4,
+                             "suggest_rank":  7,
+                             "appearances":  1,
+                             "intent":  "commercial",
+                             "score":  79,
+                             "seed":  "iptv sports uk"
+                         }
+                     ],
+    "all_candidates":  [
+                           {
+                               "keyword":  "best iptv provider firestick uk",
+                               "word_count":  5,
+                               "suggest_rank":  1,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  91,
+                               "seed":  "best iptv firestick uk"
+                           },
+                           {
+                               "keyword":  "best iptv uk trustpilot",
+                               "word_count":  4,
+                               "suggest_rank":  1,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  91,
+                               "seed":  "best iptv uk"
+                           },
+                           {
+                               "keyword":  "best iptv for football uk",
+                               "word_count":  5,
+                               "suggest_rank":  1,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  91,
+                               "seed":  "iptv for football uk"
+                           },
+                           {
+                               "keyword":  "best iptv uk 2026",
+                               "word_count":  4,
+                               "suggest_rank":  2,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  89,
+                               "seed":  "best iptv uk"
+                           },
+                           {
+                               "keyword":  "best iptv uk trustpilot for firestick",
+                               "word_count":  6,
+                               "suggest_rank":  5,
+                               "appearances":  2,
+                               "intent":  "commercial",
+                               "score":  89,
+                               "seed":  "best iptv uk"
+                           },
+                           {
+                               "keyword":  "best iptv player for firestick uk",
+                               "word_count":  6,
+                               "suggest_rank":  2,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  89,
+                               "seed":  "best iptv firestick uk"
+                           },
+                           {
+                               "keyword":  "best iptv uk provider",
+                               "word_count":  4,
+                               "suggest_rank":  3,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  87,
+                               "seed":  "best iptv uk"
+                           },
+                           {
+                               "keyword":  "best vpn for iptv firestick uk",
+                               "word_count":  6,
+                               "suggest_rank":  3,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  87,
+                               "seed":  "best iptv firestick uk"
+                           },
+                           {
+                               "keyword":  "best iptv uk with vpn",
+                               "word_count":  5,
+                               "suggest_rank":  4,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  85,
+                               "seed":  "best iptv uk"
+                           },
+                           {
+                               "keyword":  "best iptv sports uk",
+                               "word_count":  4,
+                               "suggest_rank":  4,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  85,
+                               "seed":  "iptv sports uk"
+                           },
+                           {
+                               "keyword":  "best firestick alternative for iptv uk",
+                               "word_count":  6,
+                               "suggest_rank":  6,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  81,
+                               "seed":  "best iptv firestick uk"
+                           },
+                           {
+                               "keyword":  "iptv uk subscription trial",
+                               "word_count":  4,
+                               "suggest_rank":  6,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  81,
+                               "seed":  "iptv uk"
+                           },
+                           {
+                               "keyword":  "iptv uk subscription",
+                               "word_count":  3,
+                               "suggest_rank":  1,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  81,
+                               "seed":  "iptv uk"
+                           },
+                           {
+                               "keyword":  "best iptv uk provider 2026",
+                               "word_count":  5,
+                               "suggest_rank":  7,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  79,
+                               "seed":  "best iptv uk"
+                           },
+                           {
+                               "keyword":  "iptv subscription uk sports",
+                               "word_count":  4,
+                               "suggest_rank":  7,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  79,
+                               "seed":  "iptv sports uk"
+                           },
+                           {
+                               "keyword":  "best iptv uk channels",
+                               "word_count":  4,
+                               "suggest_rank":  8,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  77,
+                               "seed":  "best iptv uk"
+                           },
+                           {
+                               "keyword":  "iptv provider uk sports",
+                               "word_count":  4,
+                               "suggest_rank":  8,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  77,
+                               "seed":  "iptv sports uk"
+                           },
+                           {
+                               "keyword":  "best iptv uk football",
+                               "word_count":  4,
+                               "suggest_rank":  9,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  75,
+                               "seed":  "best iptv uk"
+                           },
+                           {
+                               "keyword":  "iptv premier league channels",
+                               "word_count":  4,
+                               "suggest_rank":  1,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  73,
+                               "seed":  "iptv premier league"
+                           },
+                           {
+                               "keyword":  "best iptv providers uk 2026 firestick",
+                               "word_count":  6,
+                               "suggest_rank":  10,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  73,
+                               "seed":  "best iptv firestick uk"
+                           },
+                           {
+                               "keyword":  "iptv uk sports channels",
+                               "word_count":  4,
+                               "suggest_rank":  1,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  73,
+                               "seed":  "iptv sports uk"
+                           },
+                           {
+                               "keyword":  "best uk iptv forum",
+                               "word_count":  4,
+                               "suggest_rank":  10,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  73,
+                               "seed":  "best iptv uk"
+                           },
+                           {
+                               "keyword":  "best iptv uk not working",
+                               "word_count":  5,
+                               "suggest_rank":  11,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  71,
+                               "seed":  "best iptv uk"
+                           },
+                           {
+                               "keyword":  "iptv uk with vpn",
+                               "word_count":  4,
+                               "suggest_rank":  2,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  71,
+                               "seed":  "iptv uk"
+                           },
+                           {
+                               "keyword":  "is iptv blocked in uk",
+                               "word_count":  5,
+                               "suggest_rank":  2,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  71,
+                               "seed":  "iptv for football uk"
+                           },
+                           {
+                               "keyword":  "is iptv legal in uk",
+                               "word_count":  5,
+                               "suggest_rank":  3,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  69,
+                               "seed":  "iptv for football uk"
+                           },
+                           {
+                               "keyword":  "iptv uk best provider",
+                               "word_count":  4,
+                               "suggest_rank":  15,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  69,
+                               "seed":  "iptv uk"
+                           },
+                           {
+                               "keyword":  "best iptv shop uk",
+                               "word_count":  4,
+                               "suggest_rank":  13,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  69,
+                               "seed":  "best iptv uk"
+                           },
+                           {
+                               "keyword":  "best iptv uk 4k",
+                               "word_count":  4,
+                               "suggest_rank":  14,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  69,
+                               "seed":  "best iptv uk"
+                           },
+                           {
+                               "keyword":  "iptv premier league subscription",
+                               "word_count":  4,
+                               "suggest_rank":  14,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  69,
+                               "seed":  "iptv premier league"
+                           },
+                           {
+                               "keyword":  "best iptv uk usa",
+                               "word_count":  4,
+                               "suggest_rank":  12,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  69,
+                               "seed":  "best iptv uk"
+                           },
+                           {
+                               "keyword":  "iptv premier league url",
+                               "word_count":  4,
+                               "suggest_rank":  4,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  67,
+                               "seed":  "iptv premier league"
+                           },
+                           {
+                               "keyword":  "iptv sky sports uk",
+                               "word_count":  4,
+                               "suggest_rank":  5,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  65,
+                               "seed":  "iptv sports uk"
+                           },
+                           {
+                               "keyword":  "iptv tnt sports uk",
+                               "word_count":  4,
+                               "suggest_rank":  6,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  63,
+                               "seed":  "iptv sports uk"
+                           },
+                           {
+                               "keyword":  "iptv for english football",
+                               "word_count":  4,
+                               "suggest_rank":  6,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  63,
+                               "seed":  "iptv for football uk"
+                           },
+                           {
+                               "keyword":  "iptv premier league football",
+                               "word_count":  4,
+                               "suggest_rank":  6,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  63,
+                               "seed":  "iptv premier league"
+                           },
+                           {
+                               "keyword":  "iptv uk free trial",
+                               "word_count":  4,
+                               "suggest_rank":  3,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  62,
+                               "seed":  "iptv uk"
+                           },
+                           {
+                               "keyword":  "best free iptv for firestick uk",
+                               "word_count":  6,
+                               "suggest_rank":  4,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  60,
+                               "seed":  "best iptv firestick uk"
+                           },
+                           {
+                               "keyword":  "iptv premier league uk",
+                               "word_count":  4,
+                               "suggest_rank":  8,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  59,
+                               "seed":  "iptv premier league"
+                           },
+                           {
+                               "keyword":  "best iptv for firestick 2025 uk",
+                               "word_count":  6,
+                               "suggest_rank":  5,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  58,
+                               "seed":  "best iptv firestick uk"
+                           },
+                           {
+                               "keyword":  "iptv uk reviews",
+                               "word_count":  3,
+                               "suggest_rank":  4,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  57,
+                               "seed":  "iptv uk"
+                           },
+                           {
+                               "keyword":  "iptv for football",
+                               "word_count":  3,
+                               "suggest_rank":  4,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  57,
+                               "seed":  "iptv for football uk"
+                           },
+                           {
+                               "keyword":  "best iptv uk 2025",
+                               "word_count":  4,
+                               "suggest_rank":  6,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  56,
+                               "seed":  "best iptv uk"
+                           },
+                           {
+                               "keyword":  "iptv premier league games",
+                               "word_count":  4,
+                               "suggest_rank":  11,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  53,
+                               "seed":  "iptv premier league"
+                           },
+                           {
+                               "keyword":  "best iptv provider uk reddit firestick",
+                               "word_count":  6,
+                               "suggest_rank":  8,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  52,
+                               "seed":  "best iptv firestick uk"
+                           },
+                           {
+                               "keyword":  "premier league iptv code",
+                               "word_count":  4,
+                               "suggest_rank":  12,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  51,
+                               "seed":  "iptv premier league"
+                           },
+                           {
+                               "keyword":  "iptv uk channel list",
+                               "word_count":  4,
+                               "suggest_rank":  12,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  51,
+                               "seed":  "iptv uk"
+                           },
+                           {
+                               "keyword":  "iptv premier league stream",
+                               "word_count":  4,
+                               "suggest_rank":  13,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  51,
+                               "seed":  "iptv premier league"
+                           },
+                           {
+                               "keyword":  "iptv premier league canada",
+                               "word_count":  4,
+                               "suggest_rank":  15,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  51,
+                               "seed":  "iptv premier league"
+                           },
+                           {
+                               "keyword":  "iptv uk sports",
+                               "word_count":  3,
+                               "suggest_rank":  7,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  51,
+                               "seed":  "iptv uk"
+                           },
+                           {
+                               "keyword":  "best uk iptv for firestick 2024",
+                               "word_count":  6,
+                               "suggest_rank":  9,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  50,
+                               "seed":  "best iptv firestick uk"
+                           },
+                           {
+                               "keyword":  "iptv uk providers",
+                               "word_count":  3,
+                               "suggest_rank":  8,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  49,
+                               "seed":  "iptv uk"
+                           },
+                           {
+                               "keyword":  "iptv uk firestick",
+                               "word_count":  3,
+                               "suggest_rank":  9,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  47,
+                               "seed":  "iptv uk"
+                           },
+                           {
+                               "keyword":  "iptv premier league reddit",
+                               "word_count":  4,
+                               "suggest_rank":  2,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  46,
+                               "seed":  "iptv premier league"
+                           },
+                           {
+                               "keyword":  "iptv uk sports github",
+                               "word_count":  4,
+                               "suggest_rank":  2,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  46,
+                               "seed":  "iptv sports uk"
+                           },
+                           {
+                               "keyword":  "best iptv subscription uk reddit firestick",
+                               "word_count":  6,
+                               "suggest_rank":  11,
+                               "appearances":  1,
+                               "intent":  "commercial",
+                               "score":  46,
+                               "seed":  "best iptv firestick uk"
+                           },
+                           {
+                               "keyword":  "iptv uk legal",
+                               "word_count":  3,
+                               "suggest_rank":  10,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  45,
+                               "seed":  "iptv uk"
+                           },
+                           {
+                               "keyword":  "iptv uk sports playlist",
+                               "word_count":  4,
+                               "suggest_rank":  3,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  44,
+                               "seed":  "iptv sports uk"
+                           },
+                           {
+                               "keyword":  "iptv premier league free",
+                               "word_count":  4,
+                               "suggest_rank":  3,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  44,
+                               "seed":  "iptv premier league"
+                           },
+                           {
+                               "keyword":  "iptv uk channels",
+                               "word_count":  3,
+                               "suggest_rank":  11,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  43,
+                               "seed":  "iptv uk"
+                           },
+                           {
+                               "keyword":  "iptv uk m3u",
+                               "word_count":  3,
+                               "suggest_rank":  13,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  41,
+                               "seed":  "iptv uk"
+                           },
+                           {
+                               "keyword":  "iptv uk reseller",
+                               "word_count":  3,
+                               "suggest_rank":  14,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  41,
+                               "seed":  "iptv uk"
+                           },
+                           {
+                               "keyword":  "iptv football uk reddit",
+                               "word_count":  4,
+                               "suggest_rank":  5,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  40,
+                               "seed":  "iptv for football uk"
+                           },
+                           {
+                               "keyword":  "iptv premier league playlist",
+                               "word_count":  4,
+                               "suggest_rank":  5,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  40,
+                               "seed":  "iptv premier league"
+                           },
+                           {
+                               "keyword":  "iptv premier league github",
+                               "word_count":  4,
+                               "suggest_rank":  7,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  36,
+                               "seed":  "iptv premier league"
+                           },
+                           {
+                               "keyword":  "iptv premier league channels reddit",
+                               "word_count":  5,
+                               "suggest_rank":  9,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  32,
+                               "seed":  "iptv premier league"
+                           },
+                           {
+                               "keyword":  "iptv uk free",
+                               "word_count":  3,
+                               "suggest_rank":  5,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  30,
+                               "seed":  "iptv uk"
+                           },
+                           {
+                               "keyword":  "iptv premier league github m3u",
+                               "word_count":  5,
+                               "suggest_rank":  10,
+                               "appearances":  1,
+                               "intent":  "informational",
+                               "score":  30,
+                               "seed":  "iptv premier league"
+                           }
+                       ]
+}

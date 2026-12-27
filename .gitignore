@@ -1,0 +1,8 @@
+.env
+*.env
+*.key
+mcp_config.json
+node_modules/
+.DS_Store
+__pycache__/
+*.pyc
